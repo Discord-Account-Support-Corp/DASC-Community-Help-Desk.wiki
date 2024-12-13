@@ -5,5 +5,3 @@
 <html>
 <body>
 <p><mark>DASC© Help Issue Posts Are A Great Alternative To DASC© Help Issue Pages Are A Broader Piece Of Information That You Can Enjoy Reading</mark>
-# Further Support
-https://github.com/orgs/Discord-Account-Support-Corp/discussions/new?category=dasc-open-a-support-thread
